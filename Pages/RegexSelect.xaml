@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="UnrealBatchAssetDumper.Pages.RegexSelect"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Margin="10" >
+
+        <TextBlock Text="Include Regex:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <ListBox x:Name="IncludeBox"/>
+        <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+            <Button Content="Add" Width="50" Click="AddInclude_Click" />
+            <Button Content="Remove" Width="50" Margin="5,0,0,0" Click="RemoveInclude_Click" />
+        </StackPanel>
+
+        <TextBlock Text="Exclude Regex:" FontWeight="Bold" Margin="0,15,0,5"/>
+        <ListBox x:Name="ExcludeBox"/>
+        <StackPanel Orientation="Horizontal" Margin="0,10,0,10">
+            <Button Content="Add" Width="50" Click="AddExclude_Click" />
+            <Button Content="Remove" Width="50" Margin="5,0,0,0" Click="RemoveExclude_Click" />
+        </StackPanel>
+
+    </StackPanel>
+</UserControl>

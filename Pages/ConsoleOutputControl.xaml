@@ -1,0 +1,27 @@
+﻿<UserControl x:Class="UnrealBatchAssetDumper.Pages.ConsoleOutputControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:UnrealBatchAssetDumper.Pages"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid Margin="5">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Please wait while we work on processing your request..." FontSize="24" FontWeight="Bold" Margin="0,0,0,5" Grid.Row="0"/>
+        <TextBox 
+            x:Name="OutputTextBox"
+            FontSize="12"
+            Margin="0,0,0,5"
+            Grid.Row="1"
+            IsReadOnly="True"
+            AcceptsReturn="True"
+            TextWrapping="Wrap"
+            VerticalScrollBarVisibility="Auto"
+            HorizontalScrollBarVisibility="Auto" />
+    </Grid>
+</UserControl>
